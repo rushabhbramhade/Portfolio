@@ -12,12 +12,6 @@ const navItems = [
   { id: 'speaking', label: 'Speaking' },
 ]
 
-const socialLinks = [
-  { label: 'Mail', href: 'mailto:bruce@banner.com' },
-  { label: 'Instagram', href: 'https://instagram.com' },
-  { label: 'Vimeo', href: 'https://vimeo.com' },
-]
-
 export function Navigation() {
   const activeSection = useActiveSection()
   const isVisible = useScrollVisibility()
@@ -65,38 +59,6 @@ export function Navigation() {
               </button>
             ))}
           </div>
-        </div>
-
-        {/* Social Links - Right (Mobile) */}
-        <div className="flex items-center gap-4">
-          {socialLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              target={link.href.startsWith('mailto') ? undefined : '_blank'}
-              rel={link.href.startsWith('mailto') ? undefined : 'noopener noreferrer'}
-              className="text-sm text-white mix-blend-difference hover:opacity-60 transition-opacity"
-            >
-              {link.label}
-            </a>
-          ))}
-        </div>
-      </div>
-
-      {/* Desktop Social Links - Fixed Top Right (hidden on mobile) */}
-      <div className="hidden md:block fixed top-0 right-0 z-50 p-6 md:p-10">
-        <div className="flex items-center gap-6 justify-end">
-          {socialLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              target={link.href.startsWith('mailto') ? undefined : '_blank'}
-              rel={link.href.startsWith('mailto') ? undefined : 'noopener noreferrer'}
-              className="text-sm text-white mix-blend-difference hover:opacity-60 transition-opacity"
-            >
-              {link.label}
-            </a>
-          ))}
         </div>
       </div>
 

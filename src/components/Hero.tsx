@@ -1,14 +1,24 @@
 import { motion } from 'framer-motion'
+import Dither from '@/components/Dither'
 
 export function Hero() {
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      {/* Background Image - Responsive */}
+      {/* Background Dither effect */}
       <div className="absolute inset-0 w-full h-full">
-        <img
-          src="/hero-image.jpg"
-          alt="Bruce Banner"
-          className="w-full h-full object-cover object-center"
+        <Dither
+          waveColor="#bcbcbc"
+          backgroundColor="#120f17"
+          ditherMode="bayer"
+          colorNum={16}
+          pixelSize={2}
+          waveSpeed={0.05}
+          waveFrequency={2}
+          waveAmplitude={0.3}
+          mouseEffect="erase"
+          mouseRadius={0.3}
+          brightness={0.01}
+          mouseStrength={0.75}
         />
         {/* Dark overlay for better text readability */}
         <div className="absolute inset-0 bg-black/40 md:bg-black/30" />

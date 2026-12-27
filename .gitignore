@@ -17,6 +17,10 @@ dist-ssr
 !.vscode/extensions.json
 .idea
 .DS_Store
+
+# Local dev tooling (never commit)
+.opencode/
+tools/gstack-opencode/
 *.suo
 *.ntvs*
 *.njsproj
