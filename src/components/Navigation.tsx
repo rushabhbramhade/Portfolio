@@ -49,10 +49,11 @@ export function Navigation() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
+                style={{ fontFamily: "'IBM Plex Mono', monospace" }}
                 className={cn(
-                  'text-sm text-white mix-blend-difference transition-all duration-300 relative py-1',
+                  'text-white mix-blend-difference transition-all duration-300 relative py-1 text-[15px] font-bold tracking-[0.08em] uppercase',
                   'hover:opacity-60',
-                  activeSection === item.id && 'after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-white'
+                  activeSection === item.id && 'after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-[#EC7441]'
                 )}
               >
                 {item.label}
@@ -74,10 +75,11 @@ export function Navigation() {
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}
+              style={{ fontFamily: "'IBM Plex Mono', monospace" }}
               className={cn(
-                'text-sm text-white mix-blend-difference transition-all duration-300 relative py-1',
+                'text-white mix-blend-difference transition-all duration-300 relative py-1 text-[15px] font-bold tracking-[0.08em] uppercase',
                 'hover:opacity-60',
-                activeSection === item.id && 'after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-white'
+                activeSection === item.id && 'after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-[#EC7441]'
               )}
             >
               {item.label}
